@@ -1,0 +1,15 @@
+{
+  "name": "myntra-fullstack",
+  "version": "2.0.0",
+  "description": "Myntra-style men's fashion store: vanilla JS frontend + Node.js REST API + Supabase (Postgres)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
